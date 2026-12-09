@@ -1,4 +1,4 @@
-const CACHE = 'f2f-demo-v3';
+const CACHE = 'f2f-demo-v4';
 const FILES = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './assets/f2f-logo.png', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', event => {
