@@ -1,5 +1,5 @@
-const CACHE = 'f2f-demo-v6';
-const FILES = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './assets/f2f-logo.png', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
+const CACHE = 'f2f-demo-v7';
+const FILES = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './assets/f2f-logo.png', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', ...Array.from({ length: 36 }, (_, index) => `./assets/portraits/neighbor-${String(index + 1).padStart(2, '0')}.jpg`)];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
