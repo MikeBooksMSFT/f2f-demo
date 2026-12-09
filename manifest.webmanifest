@@ -1,8 +1,8 @@
 {
   "id": "./",
   "name": "F2F — Your people. Your way forward.",
-  "short_name": "F2F Demo",
-  "description": "Demo interest-free loans and F2F payment support. Ask your circle or the community. No real money.",
+  "short_name": "F2F",
+  "description": "Interest-free lending and community support. Ask your circle or the community. Product preview; no real money.",
   "start_url": "./#home",
   "scope": "./",
   "display": "standalone",
