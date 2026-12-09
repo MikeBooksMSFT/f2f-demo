@@ -29,16 +29,56 @@ const seed = [
   { id: 'payment-offer', purpose: 'emergency', title: 'I can help with an F2F payment.', story: 'An anonymous helper is offering up to $100 of fictional payment help, focused on first responders.', amount: 100, months: 0, type: 'payment-offer', color: 'mint', targetGroup: 'responders' },
   { id: 'classroom', shareCode: 'seed-091', purpose: 'teachers', title: 'A little more for the classroom.', story: 'A fictional teacher needs classroom supplies. Explore a clear interest-free loan rather than a gift.', amount: 450, funded: 180, months: 6, type: 'loan', color: 'ice' },
   { id: 'teacher-offer', purpose: 'teachers', title: 'A boost for the people who teach.', story: 'An anonymous helper is offering a fictional interest-free loan focused on teachers and classroom needs.', amount: 750, months: 6, type: 'offer', color: 'sky', targetGroup: 'teachers' },
-  { id: 'storm-help', shareCode: 'seed-097', purpose: 'emergency', title: 'When an unexpected repair can’t wait.', story: 'A fictional emergency repair request from an anonymous community member. A clear plan to repay, at 0% interest.', amount: 650, funded: 200, months: 6, type: 'loan', color: 'mint' }
+  { id: 'storm-help', shareCode: 'seed-097', purpose: 'emergency', title: 'When an unexpected repair can’t wait.', story: 'A fictional emergency repair request from an anonymous community member. A clear plan to repay, at 0% interest.', amount: 650, funded: 200, months: 6, type: 'loan', color: 'mint' },
+  { id: 'bicycle-repair', memberNumber: '101', shareCode: 'seed-101', purpose: 'work', title: 'Two wheels. One dependable commute.', story: 'A fictional bicycle repair and safety-kit request for a reliable work commute. A small loan with a clear repayment plan.', amount: 275, funded: 100, months: 4, type: 'loan', color: 'mint' },
+  { id: 'trade-tools', memberNumber: '102', shareCode: 'seed-102', purpose: 'work', title: 'The right tools for a new trade.', story: 'An anonymous demo member is planning a starter toolkit for a new role. Support is repayable, with no interest.', amount: 1200, funded: 450, months: 12, type: 'loan', color: 'ice' },
+  { id: 'teacher-laptop', memberNumber: '103', shareCode: 'seed-103', purpose: 'teachers', title: 'A laptop that can keep up with lesson plans.', story: 'A fictional classroom technology request. Explore helping a teacher replace an unreliable laptop through an interest-free loan.', amount: 950, funded: 400, months: 10, type: 'loan', color: 'sky' },
+  { id: 'classroom-storage', memberNumber: '104', shareCode: 'seed-104', purpose: 'teachers', title: 'A more organized start to the school day.', story: 'A demo request for classroom storage and reusable supplies. A modest amount, spread over five repayments.', amount: 325, funded: 100, months: 5, type: 'loan', color: 'mint' },
+  { id: 'campus-laptop', memberNumber: '105', shareCode: 'seed-105', purpose: 'college', title: 'A dependable laptop for the semester.', story: 'A fictional college equipment request from an anonymous student. Help close the remaining gap with a repayable loan.', amount: 1100, funded: 625, months: 12, type: 'loan', color: 'ice' },
+  { id: 'tuition-gap', memberNumber: '106', shareCode: 'seed-106', purpose: 'college', title: 'Close a gap. Keep a semester on track.', story: 'This invented college-expense request demonstrates a larger interest-free loan with twenty monthly repayments.', amount: 2500, funded: 1300, months: 20, type: 'loan', color: 'sky' },
+  { id: 'medical-travel', memberNumber: '109', shareCode: 'seed-109', purpose: 'medical', title: 'Room in the budget for an extra journey.', story: 'A fictional request for travel around a medical expense. No condition, treatment, or personal health information is shared.', amount: 700, funded: 225, months: 7, type: 'loan', color: 'mint' },
+  { id: 'clinic-bridge', memberNumber: '110', shareCode: 'seed-110', purpose: 'medical', title: 'A little breathing room for an unexpected bill.', story: 'An invented first-responder persona is exploring a short interest-free loan around a medical expense. No health details are collected.', amount: 400, funded: 150, months: 4, type: 'loan', color: 'ice', claim: 'responders', identityStatus: 'simulated' },
+  { id: 'urgent-appliance', memberNumber: '111', shareCode: 'seed-111', purpose: 'emergency', title: 'An everyday essential stopped working.', story: 'A fictional emergency appliance repair. A community loan could spread the cost over five repayments, without interest.', amount: 575, funded: 300, months: 5, type: 'loan', color: 'sky' },
+  { id: 'home-repair', memberNumber: '112', shareCode: 'seed-112', purpose: 'housing', title: 'A small repair before it becomes a bigger one.', story: 'An anonymous demo member is planning an essential home repair. This is a repayable loan request, not a gift.', amount: 1800, funded: 700, months: 18, type: 'loan', color: 'mint' },
+  { id: 'utility-bridge', memberNumber: '113', shareCode: 'seed-113', purpose: 'housing', title: 'Keep the household essentials covered.', story: 'A fictional short-term bridge for a utility bill. Three repayments, clear principal, and no demo interest or fees.', amount: 300, funded: 75, months: 3, type: 'loan', color: 'ice' },
+  { id: 'grocery-bridge', memberNumber: '114', shareCode: 'seed-114', purpose: 'essentials', title: 'A little space between everyday bills.', story: 'An invented request for groceries and household essentials. Explore a smaller community loan with three repayments.', amount: 225, funded: 100, months: 3, type: 'loan', color: 'sky' },
+  { id: 'new-role', memberNumber: '115', shareCode: 'seed-115', purpose: 'fresh', title: 'A fresh start with a practical plan.', story: 'A fictional military-community persona is planning moving essentials for a new chapter. The profile review is simulated, never genuine verification.', amount: 1500, funded: 500, months: 15, type: 'loan', color: 'mint', claim: 'military', identityStatus: 'simulated' },
+  { id: 'certification', memberNumber: '116', shareCode: 'seed-116', purpose: 'learning', title: 'One certification closer to the next chapter.', story: 'A fictional learning request for a course and exam materials. A clear interest-free loan, repaid over nine months.', amount: 900, funded: 350, months: 9, type: 'loan', color: 'ice' },
+  { id: 'training-kit', memberNumber: '117', shareCode: 'seed-117', purpose: 'learning', title: 'Practical supplies for a new skill.', story: 'An anonymous demo member is assembling a training kit. Help fund an invented five-month loan with no interest.', amount: 375, funded: 125, months: 5, type: 'loan', color: 'sky' },
+  { id: 'work-tools-offer', memberNumber: '118', purpose: 'work', title: 'Ready to help someone get to work.', story: 'An anonymous demo helper offers a repayable interest-free loan for work tools or transport. No commitment is created.', amount: 1500, months: 12, type: 'offer', color: 'mint' },
+  { id: 'commute-offer', memberNumber: '119', purpose: 'work', title: 'A steadier commute for someone who served.', story: 'A fictional loan offer focused on military-community transport needs. Support focus does not establish eligibility.', amount: 500, months: 5, type: 'offer', color: 'ice', targetGroup: 'military' },
+  { id: 'college-offer', memberNumber: '120', purpose: 'college', title: 'Invest in a semester, not an interest rate.', story: 'A fictional helper offers an interest-free college-expense loan. The principal would be repaid over twenty months.', amount: 2000, months: 20, type: 'offer', color: 'sky' },
+  { id: 'books-offer', memberNumber: '121', purpose: 'college', title: 'A smaller boost for books and supplies.', story: 'An anonymous demo helper has a modest interest-free loan offer for college books. Explore responding before agreeing any terms.', amount: 350, months: 5, type: 'offer', color: 'mint' },
+  { id: 'classroom-offer', memberNumber: '122', purpose: 'teachers', title: 'Let good classroom ideas take shape.', story: 'A fictional loan offer focused on teachers and classroom resources. Repayable principal, with no interest or real funds.', amount: 1200, months: 12, type: 'offer', color: 'ice', targetGroup: 'teachers' },
+  { id: 'medical-offer', memberNumber: '123', purpose: 'medical', title: 'Some breathing room when plans change.', story: 'A demo helper offers an interest-free loan around medical expenses. No personal health information is requested or shared.', amount: 1000, months: 10, type: 'offer', color: 'sky' },
+  { id: 'emergency-offer', memberNumber: '124', purpose: 'emergency', title: 'A practical hand for a first responder.', story: 'A fictional emergency-expense loan offer focused on first responders. This is a preference, not verified eligibility.', amount: 500, months: 5, type: 'offer', color: 'mint', targetGroup: 'responders' },
+  { id: 'housing-offer', memberNumber: '125', purpose: 'housing', title: 'A bigger plan for the place called home.', story: 'An anonymous demo helper offers a larger interest-free loan for essential housing costs, with twenty-four repayments.', amount: 3000, months: 24, type: 'offer', color: 'ice' },
+  { id: 'essentials-offer', memberNumber: '126', purpose: 'essentials', title: 'Small amounts can make room to breathe.', story: 'A fictional $250 loan offer for everyday essentials. A simple five-month repayment plan and zero interest.', amount: 250, months: 5, type: 'offer', color: 'sky' },
+  { id: 'restart-offer', memberNumber: '127', purpose: 'fresh', title: 'Back a fresh start with a longer runway.', story: 'A fictional larger loan offer focused on military-community fresh starts. No credit decision or real commitment occurs.', amount: 5000, months: 24, type: 'offer', color: 'mint', targetGroup: 'military' },
+  { id: 'learning-offer', memberNumber: '128', purpose: 'learning', title: 'Make room for someone to learn.', story: 'An anonymous helper offers a fictional interest-free loan for courses, tools, or learning materials.', amount: 800, months: 8, type: 'offer', color: 'ice' },
+  { id: 'installment-circle', memberNumber: '129', purpose: 'housing', title: 'I can lighten an existing loan payment.', story: 'An anonymous demo helper offers non-repayable support toward a specific F2F installment. Choose a demo loan when responding.', amount: 200, months: 0, type: 'payment-offer', color: 'sky' }
 ];
 const isOffer = card => ['offer', 'payment-offer'].includes(card.type);
 const isRepayable = card => ['loan', 'offer'].includes(card.type);
-const freshState = () => ({ session: false, requests: [], contributions: {}, payments: {}, activity: [], comments: {}, chats: {}, demoIdentities: {} });
+const profileLabels = { member: 'Anonymous member #108', neighbor: 'Anonymous neighbor #108', helper: 'Anonymous helper #108' };
+const profileIntents = { both: 'Ask for help & offer a hand', ask: 'Explore a little support', help: 'Find ways to help' };
+const profileBios = { community: 'A little structure. A lot of heart. Exploring how a community can help each other move forward.', plans: 'Clear plans, thoughtful questions, and small steps toward a stronger community.', forward: 'Looking for practical ways to offer a hand and keep good things moving forward.' };
+const freshProfile = () => ({ alias: 'member', color: 'sky', intent: 'both', bio: 'community', focus: 'everyone', interests: ['teachers', 'college', 'essentials'] });
+function validProfile(profile) {
+  return profile && typeof profile === 'object' && !Array.isArray(profile)
+    && Object.keys(profile).every(key => ['alias', 'color', 'intent', 'bio', 'focus', 'interests'].includes(key))
+    && Object.hasOwn(profileLabels, profile.alias) && ['sky', 'mint', 'ice'].includes(profile.color)
+    && Object.hasOwn(profileIntents, profile.intent) && Object.hasOwn(profileBios, profile.bio)
+    && Object.hasOwn(supportGroups, profile.focus) && Array.isArray(profile.interests)
+    && profile.interests.length <= Object.keys(purposes).length && new Set(profile.interests).size === profile.interests.length
+    && profile.interests.every(key => Object.hasOwn(purposes, key));
+}
+const freshState = () => ({ session: false, requests: [], contributions: {}, payments: {}, activity: [], comments: {}, chats: {}, demoIdentities: {}, profile: freshProfile() });
 const getLoan = id => loans.find(loan => loan.id === id);
 const memberNumbers = { morgan: '014', jules: '022', 'open-offer': '041', sam: '063', alex: '075', 'payment-offer': '088', classroom: '091', 'teacher-offer': '095', 'storm-help': '097' };
 function memberLabel(card) {
-  if (state.requests.some(item => item.id === card.id)) return 'Your demo profile';
-  return `Anonymous ${isOffer(card) ? 'helper' : 'member'} #${memberNumbers[card.id] || '100'}`;
+  if (state.requests.some(item => item.id === card.id)) return `${profileLabels[state.profile.alias]} (you)`;
+  return `Anonymous ${isOffer(card) ? 'helper' : 'member'} #${memberNumbers[card.id] || card.memberNumber || '100'}`;
 }
 function anonymizeLegacyText(text) {
   const labels = { Morgan: '#014', Jules: '#022', Taylor: '#041', Sam: '#063', Alex: '#075', Casey: '#088' };
@@ -72,6 +112,10 @@ try {
     state.comments = Object.fromEntries(Object.entries(saved.comments || {}).filter(([id, items]) => validThreadId(id) && Array.isArray(items)).map(([id, items]) => [id, items.filter(validMessage)]));
     state.chats = Object.fromEntries(Object.entries(saved.chats || {}).filter(([id, chat]) => validThreadId(id) && chat && ['requested', 'open'].includes(chat.stage) && Array.isArray(chat.messages)).map(([id, chat]) => [id, { stage: chat.stage, messages: chat.messages.filter(item => validMessage(item) && ['you', 'demo'].includes(item.from)) }]));
     state.demoIdentities = Object.fromEntries(serviceGroups.filter(group => ['pending', 'simulated'].includes(saved.demoIdentities?.[group])).map(group => [group, saved.demoIdentities[group]]));
+    if (saved.profile !== undefined) {
+      if (validProfile(saved.profile)) state.profile = saved.profile;
+      else storageWarning = 'Saved demo profile settings were invalid. The neutral fictional profile has been restored.';
+    }
     if (state.requests.length !== saved.requests.length || state.activity.length !== saved.activity.length) storageWarning = 'Some saved demo entries were invalid and were not loaded.';
   } else if (saved) storageWarning = 'Saved demo data could not be read. A fresh sandbox has been opened.';
   else if (localStorage.getItem('f2f-demo-v1')) storageWarning = 'This revised demo starts a new sandbox. Earlier prototype activity is not carried over; no real records are affected.';
@@ -105,12 +149,12 @@ function notify(message) {
 }
 function closeDialog() { $('#dialog').close(); }
 function showDialog(html) { $('#dialog-content').innerHTML = html; $('#dialog').showModal(); }
-function enter() {
+function enter(destination = 'app') {
   state.session = true;
   const saved = persist();
   closeDialog();
-  if (location.hash === '#app') render();
-  else location.hash = 'app';
+  if (location.hash === `#${destination}`) render();
+  else location.hash = destination;
   return saved;
 }
 function loanSnapshot(loan) {
@@ -163,12 +207,29 @@ function discoveryControls() {
     <label>Kind of help<select id="support-filter"><option value="all">Loans + payment help</option><option value="loan" ${supportFilter === 'loan' ? 'selected' : ''}>Interest-free loans</option><option value="payment" ${supportFilter === 'payment' ? 'selected' : ''}>Help an F2F payment</option></select></label></div>
     <div class="results-bar"><p id="results-summary" role="status" aria-live="polite"></p><button class="text-button" data-action="clear-filters">Clear filters</button></div><div id="board" class="card-grid"></div>`;
 }
+function profileView() {
+  const profile = state.profile;
+  const ownLoan = getLoan('F2F-1080');
+  const payment = paymentStatus(ownLoan);
+  const support = state.activity.reduce((sum, item) => sum + item.amount, 0);
+  const conversations = Object.values(state.chats).filter(chat => chat.stage === 'open').length;
+  return `<section class="profile-page" aria-labelledby="profile-title"><div class="profile-cover"><span class="eyebrow">YOUR CORNER OF THE COMMUNITY</span><img src="./assets/f2f-logo.png" alt="" width="90" height="90"><span class="profile-cover-note">A LITTLE STRUCTURE.<br>A LOT OF HEART.</span></div>
+    <div class="profile-heading"><div class="profile-avatar ${profile.color}" aria-hidden="true">108</div><div><span class="eyebrow">FICTIONAL DEMO PERSONA · DEVICE-LOCAL</span><h2 id="profile-title">${profileLabels[profile.alias]}</h2><p>${profileIntents[profile.intent]}</p></div><button class="button secondary small" data-action="edit-profile">Edit demo profile ↗</button></div>
+    <div class="profile-grid"><div class="profile-main"><article class="profile-panel"><div class="eyebrow">ABOUT THIS DEMO PERSONA</div><h3>Good neighbors. Clear intentions.</h3><p>${profileBios[profile.bio]}</p><div class="profile-facts"><span><small>Community label</small><strong>Anonymous · #108</strong></span><span><small>Support preference</small><strong>${supportGroups[profile.focus]}</strong></span><span><small>Identity status</small><strong>Not verified · demo only</strong></span></div><h4>Causes to explore</h4><div class="discovery-chips">${profile.interests.length ? profile.interests.map(key => `<button data-action="discover" data-category="${key}">${purposes[key].label} ↗</button>`).join('') : '<span class="local-label">Open to exploring every category.</span>'}</div><p class="fine-print">These are fictional support interests, not personal circumstances or eligibility.</p></article>
+    <article class="profile-panel profile-ripple"><div class="eyebrow">YOUR LOCAL RIPPLE</div><h3>Small steps, in one place.</h3><div class="profile-metrics"><span><strong>${state.requests.length}</strong><small>Local requests & offers</small></span><span><strong>${money(support)}</strong><small>Simulated support · no funds moved</small></span><span><strong>${conversations}</strong><small>Open local chat simulations</small></span></div><div class="profile-links"><button class="text-button" data-action="view" data-view="mine">My requests & offers ↗</button><button class="text-button" data-action="${profile.focus === 'everyone' ? 'browse' : 'discover'}" data-group="${profile.focus}">Explore my support focus ↗</button></div></article>
+    <form class="profile-panel profile-editor" id="profile-form"><div class="eyebrow">MAKE THE DEMO YOUR OWN</div><h3>Edit your fictional profile.</h3><p>Choose preset labels and preferences, not real personal information. Changes stay unencrypted in this browser. No contact details, real identity, photo, documents, or sensitive free text are collected.</p><div class="form-row"><label for="profile-alias">Anonymous display label<select id="profile-alias" name="alias">${Object.entries(profileLabels).map(([key, label]) => `<option value="${key}" ${profile.alias === key ? 'selected' : ''}>${label}</option>`).join('')}</select></label><label>Avatar palette<select name="color">${[['sky', 'F2F blue'], ['mint', 'Community green'], ['ice', 'Soft slate']].map(([key, label]) => `<option value="${key}" ${profile.color === key ? 'selected' : ''}>${label}</option>`).join('')}</select></label></div>
+    <label>How this persona would like to take part<select name="intent">${Object.entries(profileIntents).map(([key, label]) => `<option value="${key}" ${profile.intent === key ? 'selected' : ''}>${label}</option>`).join('')}</select></label><label>About this fictional persona<select name="bio">${Object.entries(profileBios).map(([key, label]) => `<option value="${key}" ${profile.bio === key ? 'selected' : ''}>${label}</option>`).join('')}</select></label><label>Support focus — a preference, not an affiliation<select name="focus">${Object.entries(supportGroups).map(([key, label]) => `<option value="${key}" ${profile.focus === key ? 'selected' : ''}>${label}</option>`).join('')}</select></label>
+    <fieldset class="profile-interests"><legend>Causes this persona would like to explore</legend>${Object.entries(purposes).map(([key, item]) => `<label class="checkbox"><input type="checkbox" name="interests" value="${key}" ${profile.interests.includes(key) ? 'checked' : ''}>${item.label}</label>`).join('')}</fieldset><p class="fine-print">An empty selection means open to all categories. These settings never enter shared request links and do not claim a real affiliation.</p><button class="button" type="submit">Save demo profile ↗</button><p class="inline-status" id="profile-status" role="status">Only this fictional persona is editable. This is not a real account.</p></form></div>
+    <aside class="profile-sidebar"><article class="profile-panel profile-loan"><span class="eyebrow">A CLEAR PLAN TO REPAY · FICTIONAL</span><h3>Your demo loan</h3><span class="loan-reference">${ownLoan.id} · ${ownLoan.title}</span><div class="profile-balance">${money(payment.balance)}<small>remaining principal in this simulation</small></div><div class="progress-label"><strong>${money(payment.covered)} <span>of ${money(ownLoan.due)} installment covered</span></strong></div><progress value="${payment.covered}" max="${ownLoan.due}" aria-label="Your fictional installment coverage"></progress><p>0% interest. ${money(payment.remaining)} remains on the current installment. No real debt, payments, or lending.</p><button class="button secondary wide" data-action="view" data-view="payments">View demo loan payments ↗</button></article>
+    <article class="profile-panel"><span class="eyebrow">CLEAR BOUNDARIES, MORE TRUST</span><h3>Anonymous by design. Demo by definition.</h3><ul class="profile-boundaries"><li>Your selected neutral label appears on local posts and comments.</li><li>No public profile is published. Labels are not authentication or a real anonymity guarantee.</li><li>Shared requests exclude your profile, interests, group preferences, reviews, and conversations.</li><li>Leaving the demo does not erase local state. Use Reset demo to clear it.</li></ul></article>
+    <article class="profile-panel"><span class="eyebrow">FICTIONAL GROUP REVIEWS</span><h3>Representation, not verification.</h3>${serviceGroups.map(group => `<div class="profile-review"><strong>${supportGroups[group]}</strong><small>${state.demoIdentities[group] === 'simulated' ? 'Simulated review complete · Not verified' : state.demoIdentities[group] === 'pending' ? 'Simulated review pending · Not verified' : 'No fictional claim selected · Not verified'}</small></div>`).join('')}<p>Try the existing fictional review step when creating a post. No service records or IDs are collected.</p><button class="text-button" data-action="request" data-audience="community">Try a fictional community post ↗</button></article></aside></div></section>`;
+}
 function appView() {
   const total = state.activity.reduce((sum, item) => sum + item.amount, 0);
   return `<section class="app-shell page-width"><div class="app-topline"><span class="eyebrow"><span class="status-dot"></span> YOUR F2F DEMO</span><div><button class="text-button" data-action="reset">Reset demo</button><button class="text-button" data-action="logout">Leave demo ↗</button></div></div><div class="section-heading"><div><h1 class="app-title">Your people. Your next step.</h1><p>A clear request. A little support. A way forward together.</p></div><div class="app-actions"><button class="button secondary" data-action="offer">Offer help ↗</button><button class="button" data-action="request">Request help +</button></div></div>
     <div class="demo-notice"><span>ⓘ</span><p><strong>A safe space to try the idea.</strong> No accounts, money, or commitments. Community activity is local and simulated; shared links are forwardable demo snapshots, not private or synchronized.</p></div>
-    <div class="app-tabs" role="group" aria-label="Demo sections">${[['community', 'Community board'], ['service', 'Military & first responders'], ['mine', 'My requests & offers'], ['payments', 'F2F loan payments']].map(([key, label]) => `<button class="${view === key ? 'active' : ''}" aria-pressed="${view === key}" data-action="view" data-view="${key}">${label}</button>`).join('')}</div>
-    ${view === 'payments' ? ledgerView() : `${view === 'community' ? '<div class="ask-paths"><button data-action="request" data-audience="direct"><span>↗</span><strong>Ask people you know</strong><small>Preview a link. Choose how to share.</small></button><button data-action="request" data-audience="community"><span>＋</span><strong>Ask the community</strong><small>Post to the local, simulated board.</small></button></div>' : ''}
+    <div class="app-tabs" role="group" aria-label="Demo sections">${[['community', 'Community board'], ['service', 'Military & first responders'], ['mine', 'My requests & offers'], ['payments', 'F2F loan payments'], ['profile', 'My demo profile']].map(([key, label]) => `<button class="${view === key ? 'active' : ''}" aria-pressed="${view === key}" data-action="view" data-view="${key}">${label}</button>`).join('')}</div>
+    ${view === 'profile' ? profileView() : view === 'payments' ? ledgerView() : `${view === 'community' ? '<div class="ask-paths"><button data-action="request" data-audience="direct"><span>↗</span><strong>Ask people you know</strong><small>Preview a link. Choose how to share.</small></button><button data-action="request" data-audience="community"><span>＋</span><strong>Ask the community</strong><small>Post to the local, simulated board.</small></button></div>' : ''}
     ${discoveryControls()}`}
     <div class="stats-grid"><div><span>Your simulated support</span><strong>${money(total)}</strong><small>No real funds moved</small></div><div><span>Your local posts & requests</span><strong>${state.requests.length.toString().padStart(2, '0')}</strong><small>No public community backend</small></div><div><span>Interest on demo loans</span><strong>0<span>%</span></strong><small>Loan principal is repayable</small></div></div>
     <section class="activity-section"><div class="section-heading"><div><div class="eyebrow">YOUR LOCAL RIPPLE</div><h2>Demo activity</h2></div><span class="local-label">No transfers · no sync</span></div>${state.activity.length ? `<ul class="activity-list">${state.activity.map(item => `<li><span class="activity-icon">↗</span><div><strong>${escapeHtml(item.title)}</strong><small>${escapeHtml(item.date)} · Simulation only</small></div><strong>${money(item.amount)}</strong></li>`).join('')}</ul>` : '<div class="empty-state"><span>↗</span><h3>Your next good thing starts here.</h3><p>Support a fictional request or respond to an offer. Your device-local activity will appear here.</p></div>'}</section></section>`;
@@ -192,7 +253,7 @@ function updateBoard() {
 function discussionHtml(card, status = '') {
   const comments = state.comments[card.id] || [];
   return `<div class="discussion-heading"><div><span class="eyebrow">COMMUNITY DISCUSSION · SIMULATION</span><h3>Questions. Encouragement. Connection.</h3></div><button class="button secondary small" data-action="chat" data-id="${escapeHtml(card.id)}">Private chat · demo ↗</button></div><div class="discussion-warning"><strong>Public comments and private-style chat are different.</strong><p>Comments below model a public post. Chat has its own request/accept flow and separate history. Neither is delivered or published; both are unencrypted device-local simulations, not a real anonymity or privacy service.</p></div>
-    <h4>Public comments · demo only</h4><div class="comment-list" aria-live="polite"><article class="comment"><strong>Anonymous member #031 <span>Sample, not live</span></strong><p>${isRepayable(card) ? 'Could you explain the repayment schedule before someone offers a hand?' : 'Can a helper contribute to just part of this installment?'}</p></article>${comments.map(item => `<article class="comment"><strong>Your demo profile <span>Local public-style comment</span></strong><p>${escapeHtml(item.body)}</p><small>${escapeHtml(item.at)} · Not published or delivered</small></article>`).join('')}</div>
+    <h4>Public comments · demo only</h4><div class="comment-list" aria-live="polite"><article class="comment"><strong>Anonymous member #031 <span>Sample, not live</span></strong><p>${isRepayable(card) ? 'Could you explain the repayment schedule before someone offers a hand?' : 'Can a helper contribute to just part of this installment?'}</p></article>${comments.map(item => `<article class="comment"><strong>${profileLabels[state.profile.alias]} (you) <span>Local public-style comment</span></strong><p>${escapeHtml(item.body)}</p><small>${escapeHtml(item.at)} · Not published or delivered</small></article>`).join('')}</div>
     <form id="comment-form" data-id="${escapeHtml(card.id)}"><label for="comment-body">Add an invented public-style comment<textarea id="comment-body" name="body" maxlength="280" rows="2" required placeholder="Encouragement or a question. No names, contact, ID, or sensitive details."></textarea></label><label class="checkbox"><input type="checkbox" required> I understand this models a public comment but stays only in this browser.</label><button class="button secondary" type="submit">Add local demo comment</button><p class="inline-status" id="comment-status" role="status">${escapeHtml(status || 'Nothing here is sent to another person or a live community.')}</p></form>`;
 }
 function conversationDialog(id) {
@@ -203,7 +264,7 @@ function conversationDialog(id) {
   closeDialog();
   showDialog(`<div class="eyebrow">PRIVATE-STYLE CONVERSATION · DEMO ONLY</div><h2 id="dialog-title">Talk through the next step.</h2><p>About “${escapeHtml(card.title)}” · ${memberLabel(card)}. Personal names are hidden in the interface, not authenticated or truly anonymized.</p><div class="discussion-warning"><strong>No real private messaging.</strong><p>No message is sent. This browser stores the simulation unencrypted; someone using the same browser could read it. Chats never appear in the public-style comments or shared links. Use invented text only — no personal, contact, service, medical, or financial details.</p></div>
     <ol class="chat-steps"><li class="${!stage ? 'current' : ''}">Request a conversation</li><li class="${stage === 'requested' ? 'current' : ''}">Simulate acceptance</li><li class="${stage === 'open' ? 'current' : ''}">Try a local conversation</li></ol><p class="chat-stage" role="status">${stage === 'open' ? 'Open in this simulation · no real member or delivery' : stage === 'requested' ? 'Request pending locally · not sent to anyone' : 'No conversation requested'}</p>
-    ${!stage ? `<button class="button wide" data-action="request-chat" data-id="${escapeHtml(id)}">Request a demo conversation ↗</button>` : stage === 'requested' ? `<p class="fine-print">In a real product, the other member would decide whether to accept. Here, you control the fictional demonstration.</p><button class="button wide" data-action="accept-chat" data-id="${escapeHtml(id)}">Simulate the other member accepting</button>` : `<div class="chat-messages" aria-live="polite"><article class="chat-message demo"><strong>Automated demo counterpart</strong><p>This is a sample conversation, not a real person. You can try discussing the fictional request here.</p></article>${chat.messages.map(item => `<article class="chat-message ${item.from}"><strong>${item.from === 'you' ? 'Your demo profile' : 'Automated demo reply'}</strong><p>${escapeHtml(item.body)}</p><small>${escapeHtml(item.at)} · Local only, not delivered</small></article>`).join('')}</div><form id="chat-form" data-id="${escapeHtml(id)}"><label for="chat-body">Invented message<textarea id="chat-body" name="body" rows="2" maxlength="280" required placeholder="Try a question. No names or sensitive details."></textarea></label><button class="button wide" type="submit">Add message to local simulation</button><p class="fine-print">Replies are fixed demonstration text, not a person or AI chat service.</p></form>`}`);
+    ${!stage ? `<button class="button wide" data-action="request-chat" data-id="${escapeHtml(id)}">Request a demo conversation ↗</button>` : stage === 'requested' ? `<p class="fine-print">In a real product, the other member would decide whether to accept. Here, you control the fictional demonstration.</p><button class="button wide" data-action="accept-chat" data-id="${escapeHtml(id)}">Simulate the other member accepting</button>` : `<div class="chat-messages" aria-live="polite"><article class="chat-message demo"><strong>Automated demo counterpart</strong><p>This is a sample conversation, not a real person. You can try discussing the fictional request here.</p></article>${chat.messages.map(item => `<article class="chat-message ${item.from}"><strong>${item.from === 'you' ? `${profileLabels[state.profile.alias]} (you)` : 'Automated demo reply'}</strong><p>${escapeHtml(item.body)}</p><small>${escapeHtml(item.at)} · Local only, not delivered</small></article>`).join('')}</div><form id="chat-form" data-id="${escapeHtml(id)}"><label for="chat-body">Invented message<textarea id="chat-body" name="body" rows="2" maxlength="280" required placeholder="Try a question. No names or sensitive details."></textarea></label><button class="button wide" type="submit">Add message to local simulation</button><p class="fine-print">Replies are fixed demonstration text, not a person or AI chat service.</p></form>`}`);
 }
 function identityPanel(group) {
   if (!serviceGroups.includes(group)) return '';
@@ -264,10 +325,12 @@ function sharedView(card) {
 }
 function render() {
   const shared = parseSharedRequest();
-  const app = location.hash === '#app';
-  document.title = shared ? 'A shared demo request — F2F' : app ? 'Your F2F demo — Loans & community' : 'F2F — Your people. Your way forward.';
+  const app = ['#app', '#profile'].includes(location.hash);
+  if (location.hash === '#profile') view = 'profile';
+  else if (view === 'profile') view = 'community';
+  document.title = shared ? 'A shared demo request — F2F' : app ? (view === 'profile' ? 'Your demo profile — F2F' : 'Your F2F demo — Loans & community') : 'F2F — Your people. Your way forward.';
   $('#main').innerHTML = shared ? sharedView(shared) : app ? (state.session ? appView() : '<section class="locked page-width"><img class="login-logo" src="./assets/f2f-logo.png" alt="F2F"><h1>Your community is waiting.</h1><p>Enter the fictional demo. No email, password, or personal information needed.</p><button class="button" data-action="login">Enter demo →</button></section>') : landing();
-  if (app && state.session && view !== 'payments') updateBoard();
+  if (app && state.session && ['community', 'service', 'mine'].includes(view)) updateBoard();
   document.querySelectorAll('header [data-action="login"]').forEach(button => { button.innerHTML = state.session ? 'Your demo ↗' : 'Demo log in ↗'; });
   const target = !app && !shared && location.hash ? document.getElementById(location.hash.slice(1)) : null;
   if (target) target.scrollIntoView();
@@ -358,7 +421,7 @@ function record(title, amount) { state.activity.unshift({ title, amount, date: n
 function finishSupport() {
   let saved;
   if (parseSharedRequest()) { saved = persist(); closeDialog(); render(); }
-  else saved = enter();
+  else saved = enter(location.hash === '#profile' ? 'profile' : 'app');
   if (saved) notify('Demo state updated on this device only. No money moved. No message was sent or commitment created.');
 }
 function resetFilters() { filter = 'all'; search = ''; categoryFilter = 'all'; groupFilter = 'all'; supportFilter = 'all'; }
@@ -368,7 +431,8 @@ document.addEventListener('click', event => {
   const action = button.dataset.action;
   if (action === 'close') closeDialog();
   if (action === 'login') login();
-  if (action === 'enter') enter();
+  if (action === 'enter') enter(location.hash === '#profile' ? 'profile' : 'app');
+  if (action === 'edit-profile') { $('#profile-form').scrollIntoView({ behavior: 'instant', block: 'start' }); $('#profile-alias').focus(); }
   if (action === 'browse' || action === 'discover') {
     resetFilters();
     view = serviceGroups.includes(button.dataset.group) ? 'service' : 'community';
@@ -401,7 +465,13 @@ document.addEventListener('click', event => {
   }
   if (action === 'copy-link') void copyLink();
   if (action === 'native-share') void deviceShare();
-  if (action === 'view') { view = button.dataset.view; resetFilters(); render(); }
+  if (action === 'view') {
+    view = button.dataset.view;
+    resetFilters();
+    const target = view === 'profile' ? '#profile' : '#app';
+    if (location.hash !== target) location.hash = target;
+    else render();
+  }
   if (action === 'filter') { filter = button.dataset.filter; render(); }
   if (action === 'clear-filters') { resetFilters(); render(); }
   if (action === 'logout') { state.session = false; persist(); location.hash = 'home'; }
@@ -427,10 +497,21 @@ document.addEventListener('change', event => {
 });
 document.addEventListener('submit', event => {
   const form = event.target;
-  if (!['public-search', 'post-form', 'comment-form', 'chat-form', 'support-form', 'offer-interest-form', 'payment-offer-form'].includes(form.id)) return;
+  if (!['profile-form', 'public-search', 'post-form', 'comment-form', 'chat-form', 'support-form', 'offer-interest-form', 'payment-offer-form'].includes(form.id)) return;
   event.preventDefault();
   if (!form.reportValidity()) return;
   const values = new FormData(form);
+  if (form.id === 'profile-form') {
+    const profile = { alias: values.get('alias'), color: values.get('color'), intent: values.get('intent'), bio: values.get('bio'), focus: values.get('focus'), interests: values.getAll('interests') };
+    if (!validProfile(profile)) { notify('Choose the preset demo profile options only. No personal details can be saved here.'); return; }
+    state.profile = profile;
+    const saved = persist();
+    render();
+    $('#profile-status').textContent = saved ? 'Demo profile saved on this device only. Nothing was published or shared.' : 'Storage unavailable: profile changes last only for this visit. Nothing was published.';
+    $('#profile-alias').focus();
+    if (saved) notify('Your fictional demo profile is updated. Nothing was published or shared.');
+    return;
+  }
   if (form.id === 'public-search') { resetFilters(); view = 'community'; search = String(values.get('query') || '').trim().slice(0, 80); enter(); return; }
   if (form.id === 'post-form') {
     const type = values.get('type');
@@ -494,7 +575,7 @@ document.addEventListener('submit', event => {
   }
   finishSupport();
 });
-window.addEventListener('hashchange', () => { render(); if (location.hash === '#app' || location.hash === '#home' || parseSharedRequest()) window.scrollTo({ top: 0, behavior: 'instant' }); });
+window.addEventListener('hashchange', () => { render(); if (['#app', '#profile', '#home'].includes(location.hash) || parseSharedRequest()) window.scrollTo({ top: 0, behavior: 'instant' }); });
 function connectionStatus() { $('#connection').textContent = navigator.onLine ? 'Demo activity stays on this device. Shared links do not sync.' : 'Offline demo · local interactions work. External sharing apps need a connection.'; }
 window.addEventListener('online', connectionStatus);
 window.addEventListener('offline', connectionStatus);
