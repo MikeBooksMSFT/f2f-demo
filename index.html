@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c32">
+  <meta name="description" content="Explore F2F: a demo of people-powered, interest-free lending and no-repayment community gifts.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>F2F — A little help. A way forward.</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="demo-strip">A fresh take on helping each other. <span>Interactive concept demo · No real money or lending</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="F2F home"><span class="brand-symbol">f2f<span>↗</span></span><span class="brand-caption">People helping people.</span></a>
+    <nav aria-label="Main navigation"><a href="#how">How it works</a><a href="#community">The community</a><a href="#about">Our idea</a></nav>
+    <div class="header-actions"><button class="text-button" data-action="login">Demo log in <span aria-hidden="true">↗</span></button><button class="button small" data-action="enter">Explore the demo <span aria-hidden="true">→</span></button></div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer>
+    <a class="brand-symbol" href="#home" aria-label="F2F home">f2f<span>↗</span></a>
+    <p>A little help can change a whole lot.</p>
+    <span>Concept demo only. Not a lender, financial service, or offer of credit.</span>
+    <button class="text-button" id="install" hidden>Install demo ↗</button>
+    <small id="connection" role="status">Your community, a little closer.</small>
+  </footer>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <button class="close-button" data-action="close" aria-label="Close dialog">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
